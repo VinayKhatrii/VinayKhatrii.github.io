@@ -1,0 +1,1 @@
+var t=[{path:`aurevia-health`,title:`Aurevia — Everyday Healthcare | Interactive Demo`,loadComponent:()=>import(`./chunk-Dq5h9q42.js`).then(e=>e.AureviaHealth),data:{noindex:!0,description:`A fictional medicine-brand storefront concept with product discovery, a sample cart, simulated checkout, and an interactive mobile app preview.`}}];export{t as demoRoutes};
